@@ -1,0 +1,23 @@
+{
+    "python2.pythonPath": "c:\\Users\\sunil\\OneDrive\\Desktop\\Student activity portal\\backend\\.venv\\Scripts\\python.exe"
+}
+{
+  "name": "Event Coordinator",
+  "email": "coordinator@college.com",
+  "password": "StrongPassword123",
+  "role": "coordinator"
+}
+{
+  "name": "Hackathon Head",
+  "email": "hackathonhead@college.com",
+  "password": "StrongPassword123",
+  "role": "event_head"
+}
+{
+  "name": "Sunil H M",
+  "email": "sunil@college.com",
+  "password": "StrongPassword123",
+  "usn": "AIT24BEEC039"
+}
+latitude = 12.9716
+longitude = 77.5946
