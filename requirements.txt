@@ -8,3 +8,4 @@ python-multipart
 deepface
 opencv-python
 geopy
+email-validator
